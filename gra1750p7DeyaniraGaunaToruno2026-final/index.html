@@ -1,0 +1,160 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Sunrise On The Reaping | Deyanira Gauna Toruno, 2026</title>
+	<style>
+		body{
+			margin: 0px;
+			min-height: 100vh;
+			background-image: linear-gradient(180deg,rgba(99,70,120,0.52),rgba(255,209,144,0.67)),url("website-background-image.png");
+			background-size: cover;
+		}
+		wrapper{
+    		background-color: transparent;
+   		 	width: 90%;
+    		max-width: 1366px;
+    		display: block;
+    		margin: auto;
+		}
+		h2{
+    		color: rgba(38,0,40,1.00);
+    		text-align: center;
+    		font-size: 15px;
+    		font-family: "Montserrat", sans-serif;
+    		font-weight: 400;
+		}
+		.navigation{
+			background-color: rgba(38,0,40,0.16);
+    		color: rgba(38,0,40,1.00);
+    		border: 1px solid rgba(38,0,40,1.00);
+   			border-radius: 25px;
+    		padding: 12px 28px;
+			margin-bottom: 20px;
+    		font-size: 15px;
+    		letter-spacing: 1px;
+    		text-transform: uppercase;
+    		cursor: pointer;
+    		transition: all 0.3s ease;
+			text-decoration: none;
+			display: inline-block;
+		}
+		.navigation:hover{
+			background-color: rgba(247,230,255,0.15);
+			border-color: rgba(247,230,255,1);
+			color: white;
+		}
+		nav{
+			display: flex;
+			justify-content: center;
+			gap: 20px;
+			font-family: "Montserrat", sans-serif;
+		}
+		.title{
+			display: block;
+			margin: 0 auto;
+			width: 100%;
+			max-width: 700px;
+			height: auto;
+		}
+		footer{
+    		text-align: center;
+    		font-size: 14px;
+    		margin-top: 25px;
+    		margin-bottom: 5px;
+    		color: rgba(38,0,40,1.00);
+    		font-family: "Montserrat", sans-serif;
+    		font-weight: 400;
+		}
+		html{
+			scroll-behavior: smooth;
+		}
+		.cast-list{
+    		list-style: none;
+    		padding: 0;
+    		display: flex;
+    		justify-content: center;
+			flex-wrap: wrap;
+   		 	gap: 30px;
+    		font-family: "Montserrat", sans-serif;
+    		text-align: center;
+		}
+		.cast-list li{
+    		display: flex;
+    		flex-direction: column;
+    		align-items: center;
+    		width: 250px;
+    		color: rgba(38,0,40,1.00);
+    		font-size: 20px;
+		}
+		.cast-list img{
+    		width: 200px;
+    		height: 200px;
+    		object-fit: cover;
+    		border-radius: 10px;
+    		border: 3px solid rgba(38,0,40,1.00);
+		}
+		.cast-list p{
+    		margin-top: 10px;
+		}
+		.cast{
+			font-size: clamp(35px, 4vw, 50px);
+			font-family: "Montserrat", sans-serif;
+			font-weight: 400;
+		}
+		.trailer{
+			display: block;
+    		width: 85%;
+			max-width: 1100px;
+    		aspect-ratio: 16 / 9;
+    		height: auto;
+    		border: 0;
+			margin: 0 auto;
+		}
+	</style>
+</head>
+
+<body>
+	<wrapper>
+	<header id="home">
+		<img src="sunrise-on-the-reaping-title-image.png" class="title">
+		<nav>
+		<a href="#home" class="navigation">Home</a>
+		<a href="#trailer" class="navigation">Trailer</a>
+		<a href="#cast" class="navigation">Cast</a>
+		<button class="navigation">Get Tickets</button>
+		</nav>
+	</header>
+		<main>
+		<h2>Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.</h2>
+		<iframe class="trailer" id="trailer" width="1337" height="752" src="https://www.youtube.com/embed/fS35YSjopjE" title="The Hunger Games: Sunrise on the Reaping (2026) Official Trailer – Joseph Zada" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+	<h2 id="cast" class="cast">Cast</h2>
+		<ul class="cast-list">
+    <li>
+        <img src="joseph-zada.jpg">
+        <p>Joseph Zada as Haymitch Abernathy</p>
+    </li>
+    <li>
+        <img src="mckenna-grace.jpg">
+        <p>Mckenna Grace as Maysilee Donner</p>
+    </li>
+    <li>
+        <img src="jesse-plemons.webp">
+        <p>Jesse Plemons as Plutarch Heavensbee</p>
+    </li>
+    <li>
+        <img src="ralph-fiennes.webp">
+        <p>Ralph Fiennes as President Snow</p>
+    </li>
+</ul>
+		</main>
+		<footer>
+		<p>&copy; 2026, Deyanira Gauna-Toruno.</p>
+		<p>This is a fictitious web page created solely for the purpose of education and training. All products and people associated with this web page are also fictitious. Any resemblance to real brands, products, or people is purely coincidental. Information provided about the product is also fictitious and should not be construed to be representative of actual products on the market in a similar product category.</p>
+		</footer>
+	</wrapper>
+</body>
+</html>
